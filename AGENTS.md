@@ -3,7 +3,7 @@
 ## リポジトリ
 
 - 開発対象は `tokimeki-marinosuke/JORoute`。元の `sakuK0307/ProjectBIG6` は参照用の upstream として扱う。作業前に `git status --short --branch` と `git remote -v` を確認する。
-- 新しい機能や修正は既存の作業ブランチが適切か確認し、必要なら main からブランチを切る。コミット・プッシュ・PRはユーザーの指示に沿って行う。コミットの作者名は `tokimeki-marinosuke` を使用する。プッシュ先・PRの対象は JORoute のリポジトリを確認する。
+- 新しい機能や修正は既存の作業ブランチが適切か確認し、必要なら main からブランチを切る。コミット・プッシュ・PRはユーザーの指示に沿って行う。コミットの作者名は `tokimeki-marinosuke` を使用する。プッシュ先は `origin`（JORoute）。PRを作るときはベースリポジトリを `tokimeki-marinosuke/JORoute`、ベースブランチを `main` と明示する。PR作成画面へのリンクは `https://github.com/tokimeki-marinosuke/JORoute/compare/main...<作業ブランチ>?expand=1` を使う。フォーク元をベースにするGitHubの既定の案内や `/pull/new/` のリンクをそのまま使用しない。
 - ローカルの絶対パスや特定のOS、特定のCodexセッションに依存しない実装にする。作業中の変更は維持し、コードとテストから現在の仕様を確認する。
 
 ## 開発方針
